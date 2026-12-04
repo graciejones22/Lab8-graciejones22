@@ -1,9 +1,9 @@
 import java.util.Scanner;
 /**
- * Write a description of class PostFixCalculator here.
+ * This class calculates the result of user input postfix expressions using a stack.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Gracie
+ * @version Fall 2026
  */
 public class PostFixCalculator
 {
