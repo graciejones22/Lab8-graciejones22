@@ -1,9 +1,9 @@
 import java.util.Scanner;
 /**
- * Write a description of class ConvertToBinary here.
+ * This class asks converts user input integers in base 10 to their binary equivalent.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Gracie
+ * @version Fall 2026
  */
 public class ConvertToBinary
 {
